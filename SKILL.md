@@ -1,0 +1,126 @@
+---
+name: oktoeight-core-method
+description: Assess, classify, and prioritize projects with the CORE Method. Use when defining a project record, calculating its cost, duration, score, 36-month Net Value, and Efficiency, assigning its strategic and financial classification, or comparing it with projects in the same classification.
+---
+
+# CORE Method
+
+## Invocation and scope
+
+Use this skill when a user asks to define, assess, classify, compare, or prioritize a project with CORE. CORE stands for Confidence, Outcome, Return, and Effort.
+
+CORE assesses projects. It does not assign people or calendar dates. Apply it to one project at a time. For comparisons, assess each project separately and compare Project Score only among projects in the same classification.
+
+This skill works independently. Do not require another skill to complete a CORE assessment. Use the conditional routing rules at the end only when the named skill is installed and the user's need matches it.
+
+## Required record
+
+The completed record must contain every field in this table.
+
+| Field | Requirement |
+| --- | --- |
+| Project Name | Use a clear, unique name. |
+| Audience | Enter exactly `Internal` or `External`. |
+| Description | State the intended result, scope, and important exclusions. |
+| Created By | Name the person who created the record. |
+| 1 FTE Balanced Cost | Enter a daily cost greater than 0 and declare one currency. |
+| Confidence | Enter an integer from 1 to 5 using the Confidence anchors. |
+| Outcome | Enter an integer from 1 to 5 using the Outcome anchors. |
+| Urgency | Enter exactly `0.5`, `1`, or `2`. |
+| Work Days | Enter total effort as a number greater than 0. |
+| Required FTE | Enter assigned capacity as a number greater than 0. |
+| Wait Time | Enter a number of days greater than or equal to 0. Use `0` when there is no wait. |
+| Monthly Benefit | Enter the expected monthly value in the same currency as 1 FTE Balanced Cost. The value must be greater than or equal to 0. |
+| Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
+
+Record the basis for the cost, effort, wait, and monthly benefit estimates. Do not invent a basis or a missing value. The only default is Wait Time of `0`.
+
+## Score anchors
+
+Select the one anchor that best matches the evidence. Do not average two anchors.
+
+| Score | Confidence anchor | Outcome anchor |
+| --- | --- | --- |
+| 1 | The method or technology is unproven for this scope. Major feasibility questions remain. | The result is a minor improvement with no clear link to a required objective. |
+| 2 | Material feasibility questions remain, and there is little evidence from comparable work. | The result is useful, but its link to a required objective is weak. |
+| 3 | The project appears feasible, but delivery requires research, testing, or new learning. | The result provides a significant improvement linked to a current objective. |
+| 4 | Comparable work has been delivered, and the remaining risks are limited and understood. | The result is material to a current objective or commitment. |
+| 5 | The work is routine for this scope, and the delivery risks are known. | Failure to deliver prevents a critical objective or obligation. |
+
+Urgency is a multiplier. Select exactly one permitted value.
+
+| Urgency | Use when |
+| --- | --- |
+| 0.5 | Deferral has no material consequence in the relevant planning period. |
+| 1 | The project has no fixed external deadline with a material consequence. |
+| 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
+
+## Procedure and calculations
+
+1. Define one project with a clear result, scope, and exclusions.
+2. Enter every required input. Record the basis for the cost, effort, wait, and monthly benefit estimates.
+3. Select Confidence, Outcome, and Urgency from their defined values.
+4. Calculate and retain each value with these formulas:
+
+   ```text
+   Total Cost = Work Days × 1 FTE Balanced Cost
+   Duration = (Work Days ÷ Required FTE) + Wait Time
+   Project Score = (Confidence + Outcome) × Urgency
+   36-month Net Value = (Monthly Benefit × 36) − Total Cost
+   Efficiency = 36-month Net Value ÷ Work Days
+   ```
+
+5. Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
+6. Mark the project **High Strategic** when Outcome is at least 4. Mark it **High Financial** only when 36-month Net Value is greater than 0. A 36-month Net Value of 0 is not High Financial.
+7. Assign the classification in this order:
+
+   | High Strategic | High Financial | Classification |
+   | --- | --- | --- |
+   | Yes | Yes | Unicorn |
+   | No | Yes | Cash Cow |
+   | Yes | No | Strategy |
+   | No | No | Distraction |
+
+8. Use Project Score to rank projects only within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target. Project Score does not change the classification.
+9. Write the Conclusion. Retain enough arithmetic and source information for another person to reproduce the result.
+
+Recalculate the complete record when any input changes. Do not preserve a classification or rank from an older calculation.
+
+## Refusal behavior
+
+Refuse to classify or rank a record when:
+
+- Audience is not exactly `Internal` or `External`;
+- a currency is missing or the two monetary inputs use different currencies;
+- a score, multiplier, or numeric input is outside its permitted values;
+- the scope is too vague to estimate Work Days;
+- the cost or benefit has no stated basis; or
+- the recorded outputs do not match the formulas.
+
+Return the record for correction. Identify each field that prevents classification or ranking and state the permitted value or required evidence. Do not invent missing values. The only default is Wait Time of `0`.
+
+## Output contract
+
+For a valid assessment, return one reproducible project record containing:
+
+1. all required record fields;
+2. the stated basis for cost, effort, wait, and monthly benefit;
+3. the arithmetic for Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency;
+4. the declared currency and Efficiency expressed as currency per work day;
+5. High Strategic and High Financial as `Yes` or `No`;
+6. the classification: `Unicorn`, `Cash Cow`, `Strategy`, or `Distraction`;
+7. whether Project Score is greater than 10; and
+8. the short Conclusion with the classification, main evidence, principal uncertainty, and recommended action.
+
+For a comparison, show each project as a separate complete record. Rank Project Score only within each classification. Do not create one ranking across classifications.
+
+For a refused assessment, return the record for correction with the blocking fields and reasons. Do not provide a classification or rank.
+
+## Conditional routing
+
+Route only when the other skill is installed. Otherwise, complete the CORE work that this skill can perform and state the remaining need without requiring a sibling skill.
+
+- If the user needs to structure a help, approval, or decision request because work is blocked, route that request to `oktoeight-case-method`.
+- If the user needs to validate and prepare a decision-focused meeting and pre-read, route that work to `oktoeight-fast-method`.
+
+Do not route ordinary CORE assessment, classification, or prioritization work to another skill.

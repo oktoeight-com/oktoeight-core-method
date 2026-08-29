@@ -148,6 +148,12 @@ Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 400,00
 - [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
 - [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) prepares a decision-focused meeting and its pre-read.
 
+## Agent skill
+
+This repository is also a portable [Agent Skill](https://agentskills.io). To install it, copy or clone this repository into the skills directory used by an Agent Skills-compatible client. Keep the directory name `oktoeight-core-method` so it matches the skill name in `SKILL.md`.
+
+This skill works alone. To combine methods, install the [CASE Method](https://github.com/oktoeight-com/oktoeight-case-method) and [FAST Method](https://github.com/oktoeight-com/oktoeight-fast-method) as sibling skill directories. Each skill routes work to another installed Oktoeight skill only when that method fits better.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change.
