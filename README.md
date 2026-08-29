@@ -114,34 +114,36 @@ Return the record for correction. Do not invent missing values. The only default
 
 ## Worked example
 
+This example uses USD. CORE accepts any declared currency when both monetary inputs use it consistently.
+
 | Field | Value |
 | --- | --- |
 | Project Name | Service Report Automation |
 | Audience | Internal |
 | Description | Create a tool that generates service reports from the existing job register. The project includes report templates, validation, and user instructions. It excludes changes to the source register and historical data cleanup. |
 | Created By | Sam Lee |
-| 1 FTE Balanced Cost | 7,000 NOK per work day, based on payroll, employer costs, and tools for the assigned role. |
+| 1 FTE Balanced Cost | 900 USD per work day, based on salary, benefits, payroll costs, equipment, and overhead for the assigned role. |
 | Confidence | 4. Comparable report automation has been delivered, and the source format is known. |
 | Outcome | 4. Faster report delivery is material to the current service-quality objective. |
 | Urgency | 2. A contractual reporting requirement starts on a fixed date. |
 | Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
 | Required FTE | 1 |
 | Wait Time | 5 days for template review |
-| Monthly Benefit | 15,000 NOK, based on 20 saved hours per month at 750 NOK per hour |
+| Monthly Benefit | 5,000 USD per month, based on 40 saved hours per month at 125 USD per hour |
 
 ```text
-Total Cost = 20 × 7,000 NOK = 140,000 NOK
+Total Cost = 20 × 900 USD = 18,000 USD
 Duration = (20 ÷ 1) + 5 = 25 days
 Project Score = (4 + 4) × 2 = 16
-36-month Net Value = (15,000 NOK × 36) − 140,000 NOK
-                   = 540,000 NOK − 140,000 NOK
-                   = 400,000 NOK
-Efficiency = 400,000 NOK ÷ 20 = 20,000 NOK per work day
+36-month Net Value = (5,000 USD × 36) − 18,000 USD
+                   = 180,000 USD − 18,000 USD
+                   = 162,000 USD
+Efficiency = 162,000 USD ÷ 20 = 8,100 USD per work day
 ```
 
-Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 400,000 NOK, so it is High Financial. The classification is **Unicorn**.
+Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 162,000 USD, so it is High Financial. The classification is **Unicorn**.
 
-**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 140,000 NOK, and has a duration of 25 days. Its Efficiency is 20,000 NOK per work day, and its Project Score of 16 exceeds the high-priority target within its class. Confirm the monthly saving against current report hours, then proceed with the defined scope.
+**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 18,000 USD, and has a duration of 25 days. Its Efficiency is 8,100 USD per work day, and its Project Score of 16 exceeds the high-priority target within its class. Confirm the monthly saving against current report hours, then proceed with the defined scope.
 
 ## Related methods
 

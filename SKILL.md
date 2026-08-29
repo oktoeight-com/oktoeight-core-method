@@ -70,7 +70,7 @@ Urgency is a multiplier. Select exactly one permitted value.
    Efficiency = 36-month Net Value ÷ Work Days
    ```
 
-5. Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
+5. Do not default a currency. Use the user's consistently declared currency throughout the record, including Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
 6. Mark the project **High Strategic** when Outcome is at least 4. Mark it **High Financial** only when 36-month Net Value is greater than 0. A 36-month Net Value of 0 is not High Financial.
 7. Assign the classification in this order:
 
