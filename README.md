@@ -1,207 +1,157 @@
 # The CORE Method
 
-The CORE Method is a universal project prioritization framework. It is a minimalist philosophy for decision-making that prioritizes technical confidence, strategic outcome, and financial return.
+The CORE Method helps you define, compare, and prioritize projects with a small set of explicit inputs. It separates strategic value from financial value, then uses cost, duration, and score calculations to support a decision.
 
-## Core Philosophy
+## Use CORE when
 
-We believe **"Complexity is the enemy of execution."** CORE is built on three immutable tenets:
+Use CORE when you need to:
 
-1.  **Plain Text over Software as a Service (SaaS):** Decisions should be recorded in portable, universal formats, such as *.Comma-Separated Values (CSV), *.Markdown (MD), or even pen and paper. Not locked in proprietary tools.
-2.  **Return over Abstraction:** We prioritize tangible financial outcomes over abstract complexity points (e.g., magic numbers or subjective scores).
-3.  **Calculated over Subjective:** Decisions must be rooted in verifiable math and data, not intuition or internal politics.
+- compare proposed projects on the same basis;
+- expose the assumptions behind cost, benefit, effort, and urgency;
+- classify a project by strategic and financial value;
+- rank projects that have the same classification; or
+- record a decision that another person can reproduce.
 
-## Why CORE?
+CORE assesses projects. It does not assign people or calendar dates.
 
-Standard frameworks collapse variables into a single abstract number. CORE uses a **Tension Model** to expose trade-offs.
+## The CORE framework
 
-| Approach | Statement | Impact |
-| :--- | :--- | :--- |
-| **Gut Feel** | *"I think this is a good idea."* | Subjective bias: decisions based on the Highest Paid Person's Opinion (HiPPO). |
-| **CORE Method** | *"This has High Return and High Confidence."* | Objective, calculated prioritization. |
+CORE stands for Confidence, Outcome, Return, and Effort.
 
-### vs. The Alternatives
+| Attribute | Question | Measure |
+| --- | --- | --- |
+| Confidence | Can the project be delivered as described? | Confidence from 1 to 5 |
+| Outcome | How strongly does the project support a required result? | Outcome from 1 to 5 |
+| Return | Does the project create financial value over 36 months? | 36-month Net Value and Efficiency |
+| Effort | What work and capacity does the project require? | Work Days, Required FTE, Wait Time, Duration, and Total Cost |
 
-| Framework | Focus | Blind Spot | CORE Solution |
-|-----------|-------|------------|---------------|
-| **MoSCoW** | Requirements Scope | Ignores profitability/Return on Investment (ROI). | Explicit **Return** metric. |
-| **RICE** | Prioritization Score | Blends risk & value into one number. | Separates **Confidence** from **Outcome**. |
-| **WSJF** | Cost of Delay | Abstract math; guesswork. | Concrete **Efficiency Score** (Currency per Day). |
+Use these anchors for Confidence and Outcome. Select the anchor that best matches the evidence. Do not average two anchors.
 
-## The CORE Framework
+| Score | Confidence anchor | Outcome anchor |
+| --- | --- | --- |
+| 1 | The method or technology is unproven for this scope. Major feasibility questions remain. | The result is a minor improvement with no clear link to a required objective. |
+| 2 | Material feasibility questions remain, and there is little evidence from comparable work. | The result is useful, but its link to a required objective is weak. |
+| 3 | The project appears feasible, but delivery requires research, testing, or new learning. | The result provides a significant improvement linked to a current objective. |
+| 4 | Comparable work has been delivered, and the remaining risks are limited and understood. | The result is material to a current objective or commitment. |
+| 5 | The work is routine for this scope, and the delivery risks are known. | Failure to deliver prevents a critical objective or obligation. |
 
-CORE stands for **C**onfidence, **O**utcome, **R**eturn, and **E**ffort. These four attributes are detailed in the following structure:
+Urgency is a multiplier with three permitted values:
 
-| Attribute | Question | Focus |
-|-----------|----------|-------|
-| **C**onfidence | *"Can we do it?"* | Feasibility, risk, competency. |
-| **O**utcome | *"Should we do it?"* | Strategy, safety, compliance. |
-| **R**eturn | *"Is it profitable?"* | ROI, efficiency, cash. |
-| **E**ffort | *"What does it cost?"* | Labor, days, budget. |
+| Urgency | Use when |
+| --- | --- |
+| 0.5 | Deferral has no material consequence in the relevant planning period. |
+| 1 | The project has no fixed external deadline with a material consequence. |
+| 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
-### Responsibility Model
+A project is **High Strategic** when Outcome is at least 4. It is **High Financial** when 36-month Net Value is greater than 0.
 
-| Role | Responsibility |
-| :--- | :--- |
-| **Confidence** | Tech Lead / Senior Engineer |
-| **Outcome** | Product Manager / Strategist |
-| **Return** | Chief Financial Officer (CFO)  / Business Analyst |
-| **Effort** | Project Manager / Team Lead |
+| High Strategic | High Financial | Classification |
+| --- | --- | --- |
+| Yes | Yes | Unicorn |
+| No | Yes | Cash Cow |
+| Yes | No | Strategy |
+| No | No | Distraction |
 
-## Operating Logic
+Project Score ranks projects within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target, and the score does not change the classification.
 
-The CORE Method uses specific calculations to drive objective prioritization.
+## Required record
 
-### 1. Project Score (Strategic Fit)
-`Project Score = (Confidence Score + Outcome Score) * Urgency Score`
+Record these fields for each project:
 
-* **Focus:** Identifies projects that are both strategically critical and safe to execute.
-* **Goal:** Score > 10.
+| Field | Requirement |
+| --- | --- |
+| Project Name | Use a clear, unique name. |
+| Audience | Enter exactly `Internal` or `External`. |
+| Description | State the intended result, scope, and important exclusions. |
+| Created By | Name the person who created the record. |
+| 1 FTE Balanced Cost | Enter a daily cost greater than 0 and declare one currency. |
+| Confidence | Enter an integer from 1 to 5 using the Confidence anchors. |
+| Outcome | Enter an integer from 1 to 5 using the Outcome anchors. |
+| Urgency | Enter exactly `0.5`, `1`, or `2`. |
+| Work Days | Enter total effort as a number greater than 0. |
+| Required FTE | Enter assigned capacity as a number greater than 0. |
+| Wait Time | Enter a number of days greater than or equal to 0. Use `0` when there is no wait. |
+| Monthly Benefit | Enter the expected monthly value in the same currency as 1 FTE Balanced Cost. The value must be greater than or equal to 0. |
+| Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
-### 2. Efficiency Score (Return)
-`Efficiency Score = ((Monthly Benefit * 36) - Total Cost) / Work Days`
+Calculate and retain these fields:
 
-* **Focus:** Return per Day of Effort.
-* **The "36" Constant:** We standardize on a **36-Month Value Horizon**. This is a tangible duration to evaluate outcome and savings without worrying about replacement by new technologies.
-* **Goal:** Identifying "Cash Cows" (High Efficiency) regardless of strategic "sexiness."
+```text
+Total Cost = Work Days × 1 FTE Balanced Cost
+Duration = (Work Days ÷ Required FTE) + Wait Time
+Project Score = (Confidence + Outcome) × Urgency
+36-month Net Value = (Monthly Benefit × 36) − Total Cost
+Efficiency = 36-month Net Value ÷ Work Days
+```
 
-### 3. Making the Decision
-Use the **Decision Matrix** to prioritize based on the combination of Strategic Fit (Project Score) and Financial Return (Efficiency Score).
+Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
 
-| Category | Project Score | Efficiency Score | Action | Logic |
-| :--- | :--- | :--- | :--- | :--- |
-| **The Unicorn** | High | High | **Do Immediately** | The perfect project. Rare. |
-| **The Cash Cow** | Low | High | **Do Next** | High return funds future strategy. |
-| **The Strategy** | High | Low | **Schedule** | Important, but requires funding from Cash Cows. |
-| **The Distraction** | Low | Low | **Drop** | Ignore. |
+## Apply CORE
 
-> [!NOTE]
-> **Prioritization vs. Scheduling**: CORE is a framework for **Prioritization**, not **Scheduling**. To maintain objectivity, it excludes explicit calendar scheduling (dates), focusing instead on relative urgency and duration.
+1. Define one project with a clear result, scope, and exclusions.
+2. Enter every required input. Record the basis for the cost, effort, wait, and monthly benefit estimates.
+3. Select Confidence, Outcome, and Urgency from their defined values.
+4. Calculate Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency with the formulas above.
+5. Mark the project High Strategic when Outcome is at least 4. Mark it High Financial only when 36-month Net Value is greater than 0.
+6. Use the matrix to assign Unicorn, Cash Cow, Strategy, or Distraction.
+7. Compare Project Score only with projects in the same classification. Treat scores greater than 10 as the high-priority target.
+8. Write the Conclusion and retain enough arithmetic and source information for another person to reproduce the result.
 
-### The CORE Integrity Check
-Before finalizing the prioritization, perform the following check:
+Recalculate the record when an input changes. Do not preserve a classification or rank from an older calculation.
 
-* **If Strategy (Outcome) is "Avoid" and Return is Low:** The project is a distraction. Do not execute.
-* **If Duration < (Work Days / Required Full Time Equivalent (FTE)):** The timeline is physically impossible. Adjust either the Scope, the Labor, or the **Urgency**.
-* **If Work Days are unknown:** The "Confidence" score is a guess. Move the project back to the research phase.
+## Refuse when
 
-## Data Structure
+Refuse to classify or rank a record when:
 
-The CORE Method relies on **The CORE Data Object**: a flat CSV file.
+- Audience is not exactly `Internal` or `External`;
+- a currency is missing or the two monetary inputs use different currencies;
+- a score, multiplier, or numeric input is outside its permitted values;
+- the scope is too vague to estimate Work Days;
+- the cost or benefit has no stated basis; or
+- the recorded outputs do not match the formulas.
 
-### Project Assessment (`project-assessment.csv`)
-The single source of truth for all projects.
+Return the record for correction. Do not invent missing values. The only default is Wait Time of `0`.
 
-| Column | Description | Comments |
-|--------|-------------|----------|
-| **Title** | Unique identifier. | e.g., "OKTO-1001" |
-| **Description** | Brief summary. | Min 3 sentences. Max 6 sentences. Define scope clearly. |
-| **Created By** | Person who created the project. | e.g., "Albert Leris" |
-| **Checked By** | Person who verified the data. | e.g., "Peer Reviewer" |
-| **Approved By** | Person who authorized the project. | e.g., "Steering Committee" |
-| **Conclusion** | Final verdict + reasoning. | Detailed reasoning linking score to verdict. |
-| **Confidence Score** | Technical Feasibility (1-5). | **5:** Routine, **3:** Unknowns, **1:** High Risk |
-| **Outcome Score** | Strategic Impact (1-5). | **5:** Critical, **3:** Strong Feature, **1:** Nice to have |
-| **Urgency Score** | Time Sensitivity Multiplier. | **2.0:** Critical Deadline, **1.0:** Standard, **0.5:** Deferrable |
-| **Work Days** | Total effort required (Man-days). | Payroll Driver |
-| **Required FTE** | Intensity of resource allocation. | e.g., `0.5` (half speed), `2.0` (two people) |
+## Worked example
 
-| **Duration** | Calendar days to delivery. | `(Work Days / FTE) + Wait Time (Lead Time, Shipment, etc.) + Weekends` |
-| **Total Cost** | Full cost (Labor + Direct). | `(Work Days * Blended Daily Rate) + External Costs` |
-| **Monthly Benefit** | Expected monthly value. | Revenue increase or Cost savings after implementation |
-| **Project Score** | Strategic Fit Sum (Max 20). | `(Confidence Score + Outcome Score) * Urgency Score` |
-| **Efficiency Score** | Financial Return per Day. | `((Monthly Benefit * 36) - Total Cost) / Work Days` |
+| Field | Value |
+| --- | --- |
+| Project Name | Service Report Automation |
+| Audience | Internal |
+| Description | Create a tool that generates service reports from the existing job register. The project includes report templates, validation, and user instructions. It excludes changes to the source register and historical data cleanup. |
+| Created By | Sam Lee |
+| 1 FTE Balanced Cost | 7,000 NOK per work day, based on payroll, employer costs, and tools for the assigned role. |
+| Confidence | 4. Comparable report automation has been delivered, and the source format is known. |
+| Outcome | 4. Faster report delivery is material to the current service-quality objective. |
+| Urgency | 2. A contractual reporting requirement starts on a fixed date. |
+| Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
+| Required FTE | 1 |
+| Wait Time | 5 days for template review |
+| Monthly Benefit | 15,000 NOK, based on 20 saved hours per month at 750 NOK per hour |
 
-## Implementation
+```text
+Total Cost = 20 × 7,000 NOK = 140,000 NOK
+Duration = (20 ÷ 1) + 5 = 25 days
+Project Score = (4 + 4) × 2 = 16
+36-month Net Value = (15,000 NOK × 36) − 140,000 NOK
+                   = 540,000 NOK − 140,000 NOK
+                   = 400,000 NOK
+Efficiency = 400,000 NOK ÷ 20 = 20,000 NOK per work day
+```
 
-The CORE Method is tool-agnostic. It applies to any spreadsheet, database, or text file. The key is the **Project Assessment CSV**.
+Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 400,000 NOK, so it is High Financial. The classification is **Unicorn**.
 
-### Example 1: Software (Migration)
+**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 140,000 NOK, and has a duration of 25 days. Its Efficiency is 20,000 NOK per work day, and its Project Score of 16 exceeds the high-priority target within its class. Confirm the monthly saving against current report hours, then proceed with the defined scope.
 
-**Context:** Determine if we should migrate legacy Postgres to Relational Database Service (RDS).
+## Related methods
 
-**CSV Entry:**
-
-| Column | Value | Notes |
-| :--- | :--- | :--- |
-| **Title** | `OKTO-1010 Database Migration` | |
-| **Description** | The current Postgres instance on legacy hardware is reaching capacity limits during peak hours (95% CPU). Migration to RDS will automate backups, enable auto-scaling, and reduce maintenance overhead. This project covers the migration of the core 'Orders' database, but excludes the archive service. | |
-| **Added By** | `Albert Leris` | |
-| **Checked By** | `Amata Almodovar` | |
-| **Approved By** | `Stanislaus Braun` | |
-| **Conclusion** | Viable. The project returns a positive efficiency score ($1,300/day) and addresses a critical outcome (Scale). Confidence matches the complexity. Approved for immediate scheduling. | |
-| **Confidence** | `4` | High, but some data risk. |
-| **Outcome** | `4` | Critical for scaling. |
-| **Urgency** | `1.0` | Standard. |
-| **Work Days** | `20` | 2 Eng * 2 Weeks. |
-| **Required FTE** | `2.0` | |
-| **Duration** | `14` | (20 / 2) + 0 + 4 weekends |
-| **Total Cost** | `10,000` | Labor. |
-| **Monthly Benefit** | `1,000` | Maintenance savings. |
-| **Project Score** | **8.0** | (4+4)*1 |
-| **Efficiency Score** | **1,300** | ((1000*36)-10000)/20 |
-
-### Example 2: Hardware (New Machine)
-
-**Context:** Purchase new 5-Axis CNC to replace failing unit.
-
-**CSV Entry:**
-
-| Column | Value | Notes |
-| :--- | :--- | :--- |
-| **Title** | `OKTO-1011 5-Axis CNC Procurement` | |
-| **Description** | Unit #4 has failed three times this month, causing 42 hours of cumulative downtime. Repair costs are escalating, and parts are becoming obsolete. Replacing this unit with a modern 5-axis equivalent ensures production continuity for Line 4 and increases throughput by 15%. | |
-| **Added By** | `Hank MacLean` | |
-| **Checked By** | `Valery Barstow` | |
-| **Approved By** | `Gwen McNamara` | |
-| **Conclusion** | Viable. This is a classic 'Cash Cow'. While the strategic innovation is moderate, the financial return is massive ($6,000/day efficiency). The downtime risk makes this urgent. | |
-| **Confidence** | `5` | Vendor installation. |
-| **Outcome** | `5` | Line 4 is down without it. |
-| **Urgency** | `1.0` | Standard. |
-| **Work Days** | `5` | Install time. |
-| **Required FTE** | `1.0` | |
-| **Duration** | `64` | (5/1) + 45 + 14 weekends |
-| **Total Cost** | `150,000` | Asset + Install. |
-| **Monthly Benefit** | `5,000` | Production increase. |
-| **Project Score** | **10.0** | (5+5)*1 |
-| **Efficiency Score** | **6,000** | ((5000*36)-150000)/5 |
-
-## Common Questions
-
-*   **"Why is Urgency a multiplier?"**
-    *   To prevent "Urgency Bias." If we just added points, a useless project (Outcome 1) due tomorrow (+5) would beat a strategic game-changer (Outcome 5) due next month (+1). Multiplication ensures that zero-value projects remain zero, regardless of the urgency.
-
-*   **"What if I am a solo entrepreneur?"**
-    *   You are all the Archetypes. However, you must score "Return" while wearing your "Business Owner" hat, strictly separating it from your "Engineer" excitement (Confidence) or "Product" vision (Outcome).
-      
-*   **"What if I don't have a CFO?"**
-    *   Assign the "Return" attribute to the business stakeholder closest to the money. The goal is logical consistency, not forensic accounting accuracy.
-
-*   **"Why plain text (CSV)?"**
-    *   Complexity prevents transparency. Proprietary tools hide logic behind paywalls. CSVs are universal, version-controllable, and force focus on the data, not the tool.
-
-*   **"Can I add more columns?"**
-    *   The core philosophy is minimalism. Every new column dilutes the decision. If you must, ensure it drives the decision, not just describes the project.
-
-## Abbreviations
-
-| Abbreviation | Definition |
-|--------------|------------|
-| **CFO** | Chief Financial Officer |
-| **CORE** | Confidence, Outcome, Return, Effort |
-| **CSV** | Comma-Separated Values |
-| **HiPPO** | Highest Paid Person's Opinion |
-| **FTE** | Full-Time Equivalent |
-| **MD** | Markdown |
-| **MoSCoW** | Must have, Should have, Could have, Won't have |
-| **RICE** | Reach, Impact, Confidence, Effort |
-| **ROI** | Return on Investment |
-| **SaaS** | Software as a Service |
-| **WSJF** | Weighted Shortest Job First |
+- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
+- [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) prepares a decision-focused meeting and its pre-read.
 
 ## Contributing
 
-We welcome improvements that align with our minimalist philosophy. Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to propose changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This work is available under the terms in [LICENSE](LICENSE).

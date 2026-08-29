@@ -6,28 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-08-29
+
 ### Added
-- "Decision Matrix" to Operating Logic (Unicorn, Cash Cow, Strategy, Distraction).
-- "Making the Decision" section clarifying "Gatekeeper" (Selection) vs "Ranker" (Scheduling) roles.
-- "Prioritization vs. Scheduling" disclaimer to ensure objectivity.
-- Explicit "Wait Time" examples (Lead Time, Shipment) to the Duration formula.
-- "Created By", "Checked By", and "Approved By" fields to Project Assessment for auditability.
+- A required project record with Audience, declared balanced cost, Wait Time, Monthly Benefit, calculated fields, and a concise Conclusion.
+- Complete score anchors, input constraints, and reproducible NOK arithmetic in the worked example.
 
 ### Changed
-- Refine core philosophy, definitions, and examples in README.
-- Updated "Project Score" formula to explicitly include Urgency multiplier (Max 20).
-- Renamed "Deadline" to "Urgency" in Integrity Check to align with prioritization focus.
-- Removed "Wait Time" as a dedicated column from Data Structure and Examples (retained in Duration calculation).
-- Expanded "Description" and "Conclusion" definitions in Project Assessment to enforce stricter rules (min/max sentences, detailed reasoning).
-- Rewrote Example 1 and Example 2 to provide substantial context and justification.
-
-### Fixed
-- Duplicate text in Operating Logic.
-- Hidden character typo in Example 1 title.
-- Missing columns in Examples 1 and 2 (Description, Conclusion, FTE).
+- Classification now uses explicit strategic and 36-month net-value thresholds for Unicorn, Cash Cow, Strategy, and Distraction.
+- Project Score now ranks projects only within the same classification, with scores greater than 10 as the high-priority target.
+- Cost, duration, net value, and efficiency now use one defined set of formulas without a weekend term.
 
 ### Removed
-- "Owner" and "Status" fields from Project Assessment to strictly separate prioritization from scheduling/execution.
+- Checked By and Approved By fields, responsibility roles, scheduling approval, the undefined Avoid value, and software-service rhetoric.
 
 ## [0.2.0] - 2026-01-04
 
@@ -71,3 +62,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Standardized data structure tables with a unified "Comments" column.
 - Reordered "Assessment Pillars" in README to match the CORE acronym (Confidence, Outcome, Return, Effort).
 - Updated "Conclusion" field definition to include a brief reasoning summary.
+
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v0.2.0...v1.0.0
+[0.2.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/oktoeight-com/oktoeight-core-method/releases/tag/v0.1.0
