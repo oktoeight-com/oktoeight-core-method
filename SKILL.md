@@ -11,7 +11,7 @@ Use this skill when a user asks to define, assess, classify, compare, or priorit
 
 CORE assesses projects. It does not assign people or calendar dates. Apply it to one project at a time. For comparisons, assess each project separately and compare Project Score only among projects in the same classification.
 
-This skill works independently. Do not require another skill to complete a CORE assessment. Use the conditional routing rules at the end only when the named skill is installed and the user's need matches it.
+This skill works independently. Do not require another skill to complete a CORE assessment. Apply the conditional routing rules at the end when another Oktoeight method fits the user's need better.
 
 ## Required record
 
@@ -29,7 +29,7 @@ The completed record must contain every field in this table.
 | Urgency | Enter exactly `0.5`, `1`, or `2`. |
 | Work Days | Enter total effort as a number greater than 0. |
 | Required FTE | Enter assigned capacity as a number greater than 0. |
-| Wait Time | Enter a number of days greater than or equal to 0. Use `0` when there is no wait. |
+| Wait Time | Enter a number of work days greater than or equal to 0. Use `0` when there is no wait. |
 | Monthly Benefit | Enter the expected monthly value in the same currency as 1 FTE Balanced Cost. The value must be greater than or equal to 0. |
 | Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
@@ -52,7 +52,7 @@ Urgency is a multiplier. Select exactly one permitted value.
 | Urgency | Use when |
 | --- | --- |
 | 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | Deferral has a material consequence, but no fixed external deadline applies. |
+| 1 | Deferral has a material consequence, but no fixed external deadline with a material consequence applies. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 ## Procedure and calculations
@@ -70,7 +70,7 @@ Urgency is a multiplier. Select exactly one permitted value.
    Efficiency = 36-month Net Value ÷ Work Days
    ```
 
-5. Do not default a currency. Use the user's consistently declared currency throughout the record, including Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
+5. Do not default a currency. Use the user's consistently declared currency throughout the record, including Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day. Express Wait Time and Duration in work days.
 6. Mark the project **High Strategic** when Outcome is at least 4. Mark it **High Financial** only when 36-month Net Value is greater than 0. A 36-month Net Value of 0 is not High Financial.
 7. Assign the classification in this order:
 
@@ -81,7 +81,7 @@ Urgency is a multiplier. Select exactly one permitted value.
    | Yes | No | Strategy |
    | No | No | Distraction |
 
-8. Use Project Score to rank projects only within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target. Project Score does not change the classification.
+8. Use Project Score to rank projects only within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target, so only a project with Urgency `2` can exceed it. Project Score does not change the classification.
 9. Write the Conclusion. Retain enough arithmetic and source information for another person to reproduce the result.
 
 Recalculate the complete record when any input changes. Do not preserve a classification or rank from an older calculation.
@@ -122,7 +122,7 @@ CORE is complete without any other skill. Never require a sibling skill to compl
 
 Route work to another installed Oktoeight skill only when its method fits the user's need better:
 
-- If the user needs to structure a help, approval, or decision request because work is blocked, use `oktoeight-case-method`.
+- If the user needs to structure a help, approval, or decision request because a concrete blocker exists, use `oktoeight-case-method`.
 - If the user needs to test whether a meeting is needed or to prepare a decision meeting and its pre-read, use `oktoeight-fast-method`.
 
 If the better-fitting skill is not installed, do not pretend to run it or invent its output. Complete the CORE work that is in scope. Otherwise, explain why CORE does not apply and name the better-fitting method. Do not route ordinary CORE assessment, classification, or prioritization work to another skill.

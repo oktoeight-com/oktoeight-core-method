@@ -7,8 +7,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [Unreleased]
 
 ### Changed
-- Clarified Urgency `1` so it no longer overlaps Urgency `0.5`: it now applies when deferral has a material consequence but no fixed external deadline applies.
-- Aligned the Related methods, Conditional routing, License, and Contributing wording with the CASE and FAST Methods.
+- Clarified Urgency `1` so the three Urgency values no longer overlap or leave a gap: `1` now applies when deferral has a material consequence but no fixed external deadline with a material consequence applies.
+- Wait Time and Duration are now stated in work days, the same unit as Work Days.
+- Stated that only a project with Urgency `2` can exceed the Project Score target of 10.
+- The worked example's Conclusion now names its principal uncertainty, as the required record asks.
+- Aligned the Related methods, Conditional routing, License, and worked-example currency wording with the CASE and FAST Methods.
 - Contribution rules now require `SKILL.md` to match the README.
 
 ## [1.1.1] - 2026-08-29

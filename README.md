@@ -40,7 +40,7 @@ Urgency is a multiplier with three permitted values:
 | Urgency | Use when |
 | --- | --- |
 | 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | Deferral has a material consequence, but no fixed external deadline applies. |
+| 1 | Deferral has a material consequence, but no fixed external deadline with a material consequence applies. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 A project is **High Strategic** when Outcome is at least 4. It is **High Financial** when 36-month Net Value is greater than 0.
@@ -52,7 +52,7 @@ A project is **High Strategic** when Outcome is at least 4. It is **High Financi
 | Yes | No | Strategy |
 | No | No | Distraction |
 
-Project Score ranks projects within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target, and the score does not change the classification.
+Project Score ranks projects within the same classification. A score greater than 10 is the high-priority target. A score of 10 does not meet that target, so only a project with Urgency `2` can exceed it. The score does not change the classification.
 
 ## Required record
 
@@ -70,7 +70,7 @@ Record these fields for each project:
 | Urgency | Enter exactly `0.5`, `1`, or `2`. |
 | Work Days | Enter total effort as a number greater than 0. |
 | Required FTE | Enter assigned capacity as a number greater than 0. |
-| Wait Time | Enter a number of days greater than or equal to 0. Use `0` when there is no wait. |
+| Wait Time | Enter a number of work days greater than or equal to 0. Use `0` when there is no wait. |
 | Monthly Benefit | Enter the expected monthly value in the same currency as 1 FTE Balanced Cost. The value must be greater than or equal to 0. |
 | Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
@@ -84,7 +84,7 @@ Project Score = (Confidence + Outcome) × Urgency
 Efficiency = 36-month Net Value ÷ Work Days
 ```
 
-Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day.
+Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day. Express Wait Time and Duration in work days.
 
 ## Apply CORE
 
@@ -128,12 +128,12 @@ This example uses USD for illustration. USD is not the default. CORE accepts any
 | Urgency | 2. A contractual reporting requirement starts on a fixed date. |
 | Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
 | Required FTE | 1 |
-| Wait Time | 5 days for template review |
+| Wait Time | 5 work days for template review |
 | Monthly Benefit | 5,000 USD per month, based on 40 saved hours per month at 125 USD per hour |
 
 ```text
 Total Cost = 20 × 900 USD = 18,000 USD
-Duration = (20 ÷ 1) + 5 = 25 days
+Duration = (20 ÷ 1) + 5 = 25 work days
 Project Score = (4 + 4) × 2 = 16
 36-month Net Value = (5,000 USD × 36) − 18,000 USD
                    = 180,000 USD − 18,000 USD
@@ -143,11 +143,11 @@ Efficiency = 162,000 USD ÷ 20 = 8,100 USD per work day
 
 Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 162,000 USD, so it is High Financial. The classification is **Unicorn**.
 
-**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 18,000 USD, and has a duration of 25 days. Its Efficiency is 8,100 USD per work day, and its Project Score of 16 exceeds the high-priority target within its class. Confirm the monthly saving against current report hours, then proceed with the defined scope.
+**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 18,000 USD, and has a duration of 25 work days. Its Efficiency is 8,100 USD per work day, and its Project Score of 16 exceeds the high-priority target within its class. The principal uncertainty is the 40-hour monthly saving. Confirm it against current report hours, then proceed with the defined scope.
 
 ## Related methods
 
-- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
+- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when a concrete blocker exists.
 - [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) tests whether a meeting is needed and prepares a decision meeting and its pre-read.
 
 ## Agent skill
