@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-11-28
+
 To upgrade a 1.2.0 record, apply the requirements below.
 
 ### Added
@@ -97,7 +99,8 @@ The CORE, CASE, and FAST Methods now share one version number.
 - Reordered "Assessment Pillars" in README to match the CORE acronym (Confidence, Outcome, Return, Effort).
 - Updated "Conclusion" field definition to include a brief reasoning summary.
 
-[Unreleased]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.0.0...v1.1.0
