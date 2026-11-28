@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+- A required Direct Cost input for one-time non-labour cost, such as equipment, materials, fabrication, licences, or external services. Total Cost now adds it to the labour cost.
+- Monthly Benefit is now net of any recurring cost the project adds, and can be negative.
+- The 36 months of Monthly Benefit are counted from delivery.
+- The evidence for the selected Confidence and Outcome anchors is now part of the record, and a missing basis blocks classification.
+
+### Changed
+- The worked example now has a 2,000 USD Direct Cost, so Total Cost is 20,000 USD, 36-month Net Value is 160,000 USD, and Efficiency is 8,000 USD per work day.
+
 ## [1.2.0] - 2026-11-28
 
 The CORE, CASE, and FAST Methods now share one version number.

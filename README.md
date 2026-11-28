@@ -65,31 +65,32 @@ Record these fields for each project:
 | Description | State the intended result, scope, and important exclusions. |
 | Created By | Name the person who created the record. |
 | 1 FTE Balanced Cost | Enter a daily cost greater than 0 and declare one currency. |
+| Direct Cost | Enter the one-time non-labour cost, such as equipment, materials, fabrication, licences, or external services, in the declared currency. Do not repeat a cost that 1 FTE Balanced Cost already covers. Enter `0` when there is none. The value must be greater than or equal to 0. |
 | Confidence | Enter an integer from 1 to 5 using the Confidence anchors. |
 | Outcome | Enter an integer from 1 to 5 using the Outcome anchors. |
 | Urgency | Enter exactly `0.5`, `1`, or `2`. |
 | Work Days | Enter total effort as a number greater than 0. |
 | Required FTE | Enter assigned capacity as a number greater than 0. |
 | Wait Time | Enter a number of work days greater than or equal to 0. Use `0` when there is no wait. |
-| Monthly Benefit | Enter the expected monthly value in the same currency as 1 FTE Balanced Cost. The value must be greater than or equal to 0. |
+| Monthly Benefit | Enter the expected monthly value after delivery, less any recurring cost the project adds, in the same currency as 1 FTE Balanced Cost. The value can be negative when the recurring cost is greater than the value. |
 | Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
 Calculate and retain these fields:
 
 ```text
-Total Cost = Work Days × 1 FTE Balanced Cost
+Total Cost = (Work Days × 1 FTE Balanced Cost) + Direct Cost
 Duration = (Work Days ÷ Required FTE) + Wait Time
 Project Score = (Confidence + Outcome) × Urgency
 36-month Net Value = (Monthly Benefit × 36) − Total Cost
 Efficiency = 36-month Net Value ÷ Work Days
 ```
 
-Use the declared currency for Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day. Express Wait Time and Duration in work days.
+Use the declared currency for Direct Cost, Total Cost, Monthly Benefit, 36-month Net Value, and Efficiency. Express Efficiency as currency per work day. Express Wait Time and Duration in work days. Count the 36 months of Monthly Benefit from delivery, not from the start of work.
 
 ## Apply CORE
 
 1. Define one project with a clear result, scope, and exclusions.
-2. Enter every required input. Record the basis for the cost, effort, wait, and monthly benefit estimates.
+2. Enter every required input. Record the basis for the cost, direct cost, effort, wait, and monthly benefit estimates, and the evidence for the selected Confidence and Outcome anchors.
 3. Select Confidence, Outcome, and Urgency from their defined values.
 4. Calculate Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency with the formulas above.
 5. Mark the project High Strategic when Outcome is at least 4. Mark it High Financial only when 36-month Net Value is greater than 0.
@@ -104,17 +105,17 @@ Recalculate the record when an input changes. Do not preserve a classification o
 Refuse to classify or rank a record when:
 
 - Audience is not exactly `Internal` or `External`;
-- a currency is missing or the two monetary inputs use different currencies;
+- a currency is missing or the monetary inputs use different currencies;
 - a score, multiplier, or numeric input is outside its permitted values;
 - the scope is too vague to estimate Work Days;
-- the cost or benefit has no stated basis; or
+- an estimate or a selected anchor has no stated basis; or
 - the recorded outputs do not match the formulas.
 
 Return the record for correction. Do not invent missing values. The only default is Wait Time of `0`.
 
 ## Worked example
 
-This example uses USD for illustration. USD is not the default. CORE accepts any declared currency when both monetary inputs use it consistently.
+This example uses USD for illustration. USD is not the default. CORE accepts any declared currency when all monetary inputs use it consistently.
 
 | Field | Value |
 | --- | --- |
@@ -123,27 +124,28 @@ This example uses USD for illustration. USD is not the default. CORE accepts any
 | Description | Create a tool that generates service reports from the existing job register. The project includes report templates, validation, and user instructions. It excludes changes to the source register and historical data cleanup. |
 | Created By | Sam Lee |
 | 1 FTE Balanced Cost | 900 USD per work day, based on salary, benefits, payroll costs, equipment, and overhead for the assigned role. |
+| Direct Cost | 2,000 USD for a perpetual PDF rendering licence, based on the vendor's quote. |
 | Confidence | 4. Comparable report automation has been delivered, and the source format is known. |
 | Outcome | 4. Faster report delivery is material to the current service-quality objective. |
 | Urgency | 2. A contractual reporting requirement starts on a fixed date, and late reports trigger a service credit under the contract. |
 | Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
 | Required FTE | 1 |
 | Wait Time | 5 work days for template review |
-| Monthly Benefit | 5,000 USD per month, based on 40 saved hours per month at 125 USD per hour |
+| Monthly Benefit | 5,000 USD per month after delivery, based on 40 saved hours per month at 125 USD per hour. The tool adds no recurring cost. |
 
 ```text
-Total Cost = 20 × 900 USD = 18,000 USD
+Total Cost = (20 × 900 USD) + 2,000 USD = 20,000 USD
 Duration = (20 ÷ 1) + 5 = 25 work days
 Project Score = (4 + 4) × 2 = 16
-36-month Net Value = (5,000 USD × 36) − 18,000 USD
-                   = 180,000 USD − 18,000 USD
-                   = 162,000 USD
-Efficiency = 162,000 USD ÷ 20 = 8,100 USD per work day
+36-month Net Value = (5,000 USD × 36) − 20,000 USD
+                   = 180,000 USD − 20,000 USD
+                   = 160,000 USD
+Efficiency = 160,000 USD ÷ 20 = 8,000 USD per work day
 ```
 
-Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 162,000 USD, so it is High Financial. The classification is **Unicorn**.
+Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 160,000 USD, so it is High Financial. The classification is **Unicorn**.
 
-**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 18,000 USD, and has a duration of 25 work days. Its Efficiency is 8,100 USD per work day, and its Project Score of 16 exceeds the high-priority target within its class. The principal uncertainty is the 40-hour monthly saving. Confirm it against current report hours, then proceed with the defined scope.
+**Conclusion:** Service Report Automation is a Unicorn because it is both High Strategic and High Financial. It requires 20 work days, costs 20,000 USD, and has a duration of 25 work days. Its Efficiency is 8,000 USD per work day, and its Project Score of 16 exceeds the high-priority target within its class. The principal uncertainty is the 40-hour monthly saving. Confirm it against current report hours, then proceed with the defined scope.
 
 ## Related methods
 
