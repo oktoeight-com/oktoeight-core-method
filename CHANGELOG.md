@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-28
+
+The CORE, CASE, and FAST Methods now share one version number.
+
 ### Changed
 - Clarified the Urgency anchors so each project fits exactly one value: `2` when a fixed external deadline has a material consequence; otherwise `1` when deferral has a material consequence in the relevant planning period, and `0.5` when it does not.
 - The worked example now states the material consequence behind its Urgency of `2`.
@@ -82,7 +86,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Reordered "Assessment Pillars" in README to match the CORE acronym (Confidence, Outcome, Return, Effort).
 - Updated "Conclusion" field definition to include a brief reasoning summary.
 
-[Unreleased]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/oktoeight-com/oktoeight-core-method/compare/v0.2.0...v1.0.0
