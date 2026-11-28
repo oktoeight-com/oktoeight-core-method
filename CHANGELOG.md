@@ -7,13 +7,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [Unreleased]
 
 ### Added
-- A required Direct Cost input for one-time non-labour cost, such as equipment, materials, fabrication, licences, or external services. Total Cost now adds it to the labour cost.
-- Monthly Benefit is now net of any recurring cost the project adds, and can be negative.
-- The 36 months of Monthly Benefit are counted from delivery.
-- The evidence for the selected Confidence and Outcome anchors is now part of the record, and a missing basis blocks classification.
+- A required Direct Cost input for the non-labor cost to deliver the project, such as equipment, materials, fabrication, licenses, or external services.
 
 ### Changed
+- Total Cost is now `(Work Days × 1 FTE Balanced Cost) + Direct Cost`.
+- Monthly Benefit is now the value after delivery, net of any recurring cost the project adds, and can be negative. The 36 months of benefit are counted from delivery.
+- Every estimate needs a stated basis, and the Confidence, Outcome, and Urgency selections need their evidence. A missing basis blocks classification. A Wait Time or Direct Cost of `0` needs no basis.
 - The worked example now has a 2,000 USD Direct Cost, so Total Cost is 20,000 USD, 36-month Net Value is 160,000 USD, and Efficiency is 8,000 USD per work day.
+
+### Upgrade
+- A 1.2.0 record becomes valid by adding Direct Cost (`0` when there is none) and the evidence for each score. Its outputs do not change when the project has no direct or recurring cost.
 
 ## [1.2.0] - 2026-11-28
 

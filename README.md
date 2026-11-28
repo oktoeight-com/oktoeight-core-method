@@ -65,7 +65,7 @@ Record these fields for each project:
 | Description | State the intended result, scope, and important exclusions. |
 | Created By | Name the person who created the record. |
 | 1 FTE Balanced Cost | Enter a daily cost greater than 0 and declare one currency. |
-| Direct Cost | Enter the one-time non-labour cost, such as equipment, materials, fabrication, licences, or external services, in the declared currency. Do not repeat a cost that 1 FTE Balanced Cost already covers. Enter `0` when there is none. The value must be greater than or equal to 0. |
+| Direct Cost | Enter the total non-labor cost to deliver the project, such as equipment, materials, fabrication, licenses, external services, or charges incurred during delivery, in the declared currency. Do not repeat a cost that 1 FTE Balanced Cost already covers. Enter `0` when there is none. The value must be greater than or equal to 0. |
 | Confidence | Enter an integer from 1 to 5 using the Confidence anchors. |
 | Outcome | Enter an integer from 1 to 5 using the Outcome anchors. |
 | Urgency | Enter exactly `0.5`, `1`, or `2`. |
@@ -90,8 +90,8 @@ Use the declared currency for Direct Cost, Total Cost, Monthly Benefit, 36-month
 ## Apply CORE
 
 1. Define one project with a clear result, scope, and exclusions.
-2. Enter every required input. Record the basis for the cost, direct cost, effort, wait, and monthly benefit estimates, and the evidence for the selected Confidence and Outcome anchors.
-3. Select Confidence, Outcome, and Urgency from their defined values.
+2. Enter every required input. Record the basis for the 1 FTE Balanced Cost, Direct Cost, Work Days, Wait Time, and Monthly Benefit estimates.
+3. Select Confidence, Outcome, and Urgency from their defined values, and record the evidence for each selection.
 4. Calculate Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency with the formulas above.
 5. Mark the project High Strategic when Outcome is at least 4. Mark it High Financial only when 36-month Net Value is greater than 0.
 6. Use the matrix to assign Unicorn, Cash Cow, Strategy, or Distraction.
@@ -108,7 +108,7 @@ Refuse to classify or rank a record when:
 - a currency is missing or the monetary inputs use different currencies;
 - a score, multiplier, or numeric input is outside its permitted values;
 - the scope is too vague to estimate Work Days;
-- an estimate or a selected anchor has no stated basis; or
+- an estimate or a selected score has no stated basis (a Wait Time or Direct Cost of `0` needs none); or
 - the recorded outputs do not match the formulas.
 
 Return the record for correction. Do not invent missing values. The only default is Wait Time of `0`.
@@ -124,7 +124,7 @@ This example uses USD for illustration. USD is not the default. CORE accepts any
 | Description | Create a tool that generates service reports from the existing job register. The project includes report templates, validation, and user instructions. It excludes changes to the source register and historical data cleanup. |
 | Created By | Sam Lee |
 | 1 FTE Balanced Cost | 900 USD per work day, based on salary, benefits, payroll costs, equipment, and overhead for the assigned role. |
-| Direct Cost | 2,000 USD for a perpetual PDF rendering licence, based on the vendor's quote. |
+| Direct Cost | 2,000 USD for a perpetual PDF rendering license, based on the vendor's quote. |
 | Confidence | 4. Comparable report automation has been delivered, and the source format is known. |
 | Outcome | 4. Faster report delivery is material to the current service-quality objective. |
 | Urgency | 2. A contractual reporting requirement starts on a fixed date, and late reports trigger a service credit under the contract. |

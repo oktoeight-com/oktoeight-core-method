@@ -24,7 +24,7 @@ The completed record must contain every field in this table.
 | Description | State the intended result, scope, and important exclusions. |
 | Created By | Name the person who created the record. |
 | 1 FTE Balanced Cost | Enter a daily cost greater than 0 and declare one currency. |
-| Direct Cost | Enter the one-time non-labour cost, such as equipment, materials, fabrication, licences, or external services, in the declared currency. Do not repeat a cost that 1 FTE Balanced Cost already covers. Enter `0` when there is none. The value must be greater than or equal to 0. |
+| Direct Cost | Enter the total non-labor cost to deliver the project, such as equipment, materials, fabrication, licenses, external services, or charges incurred during delivery, in the declared currency. Do not repeat a cost that 1 FTE Balanced Cost already covers. Enter `0` when there is none. The value must be greater than or equal to 0. |
 | Confidence | Enter an integer from 1 to 5 using the Confidence anchors. |
 | Outcome | Enter an integer from 1 to 5 using the Outcome anchors. |
 | Urgency | Enter exactly `0.5`, `1`, or `2`. |
@@ -34,7 +34,7 @@ The completed record must contain every field in this table.
 | Monthly Benefit | Enter the expected monthly value after delivery, less any recurring cost the project adds, in the same currency as 1 FTE Balanced Cost. The value can be negative when the recurring cost is greater than the value. |
 | Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
-Record the basis for the cost, direct cost, effort, wait, and monthly benefit estimates, and the evidence for the selected Confidence and Outcome anchors. Do not invent a basis or a missing value. The only default is Wait Time of `0`.
+Record the basis for the 1 FTE Balanced Cost, Direct Cost, Work Days, Wait Time, and Monthly Benefit estimates, and the evidence for the selected Confidence, Outcome, and Urgency. Do not invent a basis or a missing value. The only default is Wait Time of `0`.
 
 ## Score anchors
 
@@ -59,8 +59,8 @@ Urgency is a multiplier. Select exactly one permitted value.
 ## Procedure and calculations
 
 1. Define one project with a clear result, scope, and exclusions.
-2. Enter every required input. Record the basis for the cost, direct cost, effort, wait, and monthly benefit estimates, and the evidence for the selected Confidence and Outcome anchors.
-3. Select Confidence, Outcome, and Urgency from their defined values.
+2. Enter every required input. Record the basis for the 1 FTE Balanced Cost, Direct Cost, Work Days, Wait Time, and Monthly Benefit estimates.
+3. Select Confidence, Outcome, and Urgency from their defined values, and record the evidence for each selection.
 4. Calculate and retain each value with these formulas:
 
    ```text
@@ -95,7 +95,7 @@ Refuse to classify or rank a record when:
 - a currency is missing or the monetary inputs use different currencies;
 - a score, multiplier, or numeric input is outside its permitted values;
 - the scope is too vague to estimate Work Days;
-- an estimate or a selected anchor has no stated basis; or
+- an estimate or a selected score has no stated basis (a Wait Time or Direct Cost of `0` needs none); or
 - the recorded outputs do not match the formulas.
 
 Return the record for correction. Identify each field that prevents classification or ranking and state the permitted value or required evidence. Do not invent missing values. The only default is Wait Time of `0`.
@@ -105,7 +105,7 @@ Return the record for correction. Identify each field that prevents classificati
 For a valid assessment, return one reproducible project record containing:
 
 1. all required record fields;
-2. the stated basis for cost, direct cost, effort, wait, and monthly benefit, and the evidence for Confidence and Outcome;
+2. the stated basis for 1 FTE Balanced Cost, Direct Cost, Work Days, Wait Time, and Monthly Benefit, and the evidence for Confidence, Outcome, and Urgency;
 3. the arithmetic for Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency;
 4. the declared currency, Efficiency expressed as currency per work day, and Wait Time and Duration in work days;
 5. High Strategic and High Financial as `Yes` or `No`;
