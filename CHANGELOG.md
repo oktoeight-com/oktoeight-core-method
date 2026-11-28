@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
-A 1.2.0 record becomes valid by adding Direct Cost (`0` when there is none) and the evidence for each score. Its outputs do not change when the project has no direct or recurring cost.
+To upgrade a 1.2.0 record, apply the requirements below.
 
 ### Added
 - A required Direct Cost input for the non-labor cost to deliver the project, such as equipment, materials, fabrication, licenses, or external services.

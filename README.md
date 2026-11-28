@@ -90,7 +90,7 @@ Use the declared currency for Direct Cost, Total Cost, Monthly Benefit, 36-month
 ## Apply CORE
 
 1. Define one project with a clear result, scope, and exclusions.
-2. Enter every required input. Record the basis for the 1 FTE Balanced Cost, Direct Cost, Work Days, Wait Time, and Monthly Benefit estimates.
+2. Enter every required input. Record the basis for the 1 FTE Balanced Cost, Work Days, and Monthly Benefit estimates, and for any nonzero Direct Cost or Wait Time.
 3. Select Confidence, Outcome, and Urgency from their defined values, and record the evidence for each selection.
 4. Calculate Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency with the formulas above.
 5. Mark the project High Strategic when Outcome is at least 4. Mark it High Financial only when 36-month Net Value is greater than 0.
@@ -108,7 +108,7 @@ Refuse to classify or rank a record when:
 - a currency is missing or the monetary inputs use different currencies;
 - a score, multiplier, or numeric input is outside its permitted values;
 - the scope is too vague to estimate Work Days;
-- an estimate or a selected score has no stated basis (a Wait Time or Direct Cost of `0` needs none); or
+- an estimate has no stated basis (a Wait Time or Direct Cost of `0` needs none), or a Confidence, Outcome, or Urgency selection has no stated evidence; or
 - the recorded outputs do not match the formulas.
 
 Return the record for correction. Do not invent missing values. The only default is Wait Time of `0`.
