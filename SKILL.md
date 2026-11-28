@@ -34,7 +34,7 @@ The completed record must contain every field in this table.
 | Monthly Benefit | Enter the expected monthly value after delivery, less any recurring cost the project adds, in the same currency as 1 FTE Balanced Cost. The value can be negative when the recurring cost is greater than the value. |
 | Conclusion | State the classification, main evidence, principal uncertainty, and recommended action in a short conclusion. |
 
-Record the basis for the 1 FTE Balanced Cost, Work Days, and Monthly Benefit estimates, and for any nonzero Direct Cost or Wait Time, and the evidence for the selected Confidence, Outcome, and Urgency. Do not invent a basis or a missing value. The only default is Wait Time of `0`.
+Record the basis for the 1 FTE Balanced Cost, Work Days, and Monthly Benefit estimates, and for any nonzero Direct Cost or Wait Time, and the evidence for the selected Confidence, Outcome, and Urgency. Do not invent a basis, evidence, or a missing value. The only default is Wait Time of `0`.
 
 ## Score anchors
 

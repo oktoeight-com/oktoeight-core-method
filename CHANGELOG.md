@@ -14,7 +14,7 @@ To upgrade a 1.2.0 record, apply the requirements below.
 ### Changed
 - Total Cost is now `(Work Days × 1 FTE Balanced Cost) + Direct Cost`.
 - Monthly Benefit is now the value after delivery, net of any recurring cost the project adds, and can be negative. The 36 months of benefit are counted from delivery.
-- Every estimate needs a stated basis, and the Confidence, Outcome, and Urgency selections need their evidence. A missing basis blocks classification. A Wait Time or Direct Cost of `0` needs no basis.
+- State the basis for the 1 FTE Balanced Cost, Work Days, and Monthly Benefit estimates and for any nonzero Direct Cost or Wait Time, and record the evidence for each Confidence, Outcome, and Urgency selection. A missing basis or missing evidence blocks classification.
 - The worked example now has a 2,000 USD Direct Cost, so Total Cost is 20,000 USD, 36-month Net Value is 160,000 USD, and Efficiency is 8,000 USD per work day.
 
 ## [1.2.0] - 2026-11-28

@@ -130,7 +130,7 @@ This example uses USD for illustration. USD is not the default. CORE accepts any
 | Urgency | 2. A contractual reporting requirement starts on a fixed date, and late reports trigger a service credit under the contract. |
 | Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
 | Required FTE | 1 |
-| Wait Time | 5 work days for template review |
+| Wait Time | 5 work days, based on the reviewers' agreed turnaround for template review |
 | Monthly Benefit | 5,000 USD per month after delivery, based on 40 saved hours per month at 125 USD per hour. The tool adds no recurring cost. |
 
 ```text
