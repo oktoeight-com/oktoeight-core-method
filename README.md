@@ -39,8 +39,8 @@ Urgency is a multiplier with three permitted values:
 
 | Urgency | Use when |
 | --- | --- |
-| 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | Deferral has a material consequence, but no fixed external deadline with a material consequence applies. |
+| 0.5 | No fixed external deadline with a material consequence applies, and deferral has no material consequence in the relevant planning period. |
+| 1 | No fixed external deadline with a material consequence applies, and deferral has a material consequence in the relevant planning period. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 A project is **High Strategic** when Outcome is at least 4. It is **High Financial** when 36-month Net Value is greater than 0.
@@ -125,7 +125,7 @@ This example uses USD for illustration. USD is not the default. CORE accepts any
 | 1 FTE Balanced Cost | 900 USD per work day, based on salary, benefits, payroll costs, equipment, and overhead for the assigned role. |
 | Confidence | 4. Comparable report automation has been delivered, and the source format is known. |
 | Outcome | 4. Faster report delivery is material to the current service-quality objective. |
-| Urgency | 2. A contractual reporting requirement starts on a fixed date. |
+| Urgency | 2. A contractual reporting requirement starts on a fixed date, and late reports trigger a service credit under the contract. |
 | Work Days | 20: 6 for source integration, 8 for report generation and validation, 4 for templates, and 2 for user instructions. |
 | Required FTE | 1 |
 | Wait Time | 5 work days for template review |

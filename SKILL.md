@@ -51,8 +51,8 @@ Urgency is a multiplier. Select exactly one permitted value.
 
 | Urgency | Use when |
 | --- | --- |
-| 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | Deferral has a material consequence, but no fixed external deadline with a material consequence applies. |
+| 0.5 | No fixed external deadline with a material consequence applies, and deferral has no material consequence in the relevant planning period. |
+| 1 | No fixed external deadline with a material consequence applies, and deferral has a material consequence in the relevant planning period. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 ## Procedure and calculations
@@ -106,7 +106,7 @@ For a valid assessment, return one reproducible project record containing:
 1. all required record fields;
 2. the stated basis for cost, effort, wait, and monthly benefit;
 3. the arithmetic for Total Cost, Duration, Project Score, 36-month Net Value, and Efficiency;
-4. the declared currency and Efficiency expressed as currency per work day;
+4. the declared currency, Efficiency expressed as currency per work day, and Wait Time and Duration in work days;
 5. High Strategic and High Financial as `Yes` or `No`;
 6. the classification: `Unicorn`, `Cash Cow`, `Strategy`, or `Distraction`;
 7. whether Project Score is greater than 10; and

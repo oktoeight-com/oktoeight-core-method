@@ -7,7 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [Unreleased]
 
 ### Changed
-- Clarified Urgency `1` so the three Urgency values no longer overlap or leave a gap: `1` now applies when deferral has a material consequence but no fixed external deadline with a material consequence applies.
+- Clarified the Urgency anchors so each project fits exactly one value: `2` when a fixed external deadline has a material consequence; otherwise `1` when deferral has a material consequence in the relevant planning period, and `0.5` when it does not.
+- The worked example now states the material consequence behind its Urgency of `2`.
 - Wait Time and Duration are now stated in work days, the same unit as Work Days.
 - Stated that only a project with Urgency `2` can exceed the Project Score target of 10.
 - The worked example's Conclusion now names its principal uncertainty, as the required record asks.
