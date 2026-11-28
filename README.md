@@ -40,7 +40,7 @@ Urgency is a multiplier with three permitted values:
 | Urgency | Use when |
 | --- | --- |
 | 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | The project has no fixed external deadline with a material consequence. |
+| 1 | Deferral has a material consequence, but no fixed external deadline applies. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 A project is **High Strategic** when Outcome is at least 4. It is **High Financial** when 36-month Net Value is greater than 0.
@@ -114,7 +114,7 @@ Return the record for correction. Do not invent missing values. The only default
 
 ## Worked example
 
-This example uses USD. CORE accepts any declared currency when both monetary inputs use it consistently.
+This example uses USD for illustration. USD is not the default. CORE accepts any declared currency when both monetary inputs use it consistently.
 
 | Field | Value |
 | --- | --- |
@@ -148,7 +148,7 @@ Outcome is 4, so the project is High Strategic. Its 36-month Net Value is 162,00
 ## Related methods
 
 - [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
-- [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) prepares a decision-focused meeting and its pre-read.
+- [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) tests whether a meeting is needed and prepares a decision meeting and its pre-read.
 
 ## Agent skill
 
@@ -162,4 +162,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change.
 
 ## License
 
-This work is available under the terms in [LICENSE](LICENSE).
+The CORE Method is available under the [MIT License](LICENSE).

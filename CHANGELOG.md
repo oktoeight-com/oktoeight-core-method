@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Changed
+- Clarified Urgency `1` so it no longer overlaps Urgency `0.5`: it now applies when deferral has a material consequence but no fixed external deadline applies.
+- Aligned the Related methods, Conditional routing, License, and Contributing wording with the CASE and FAST Methods.
+- Contribution rules now require `SKILL.md` to match the README.
+
 ## [1.1.1] - 2026-08-29
 
 ### Changed

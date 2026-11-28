@@ -52,7 +52,7 @@ Urgency is a multiplier. Select exactly one permitted value.
 | Urgency | Use when |
 | --- | --- |
 | 0.5 | Deferral has no material consequence in the relevant planning period. |
-| 1 | The project has no fixed external deadline with a material consequence. |
+| 1 | Deferral has a material consequence, but no fixed external deadline applies. |
 | 2 | A fixed regulatory, contractual, or other external deadline has a material consequence. |
 
 ## Procedure and calculations
@@ -118,9 +118,11 @@ For a refused assessment, return the record for correction with the blocking fie
 
 ## Conditional routing
 
-Route only when the other skill is installed. Otherwise, complete the CORE work that this skill can perform and state the remaining need without requiring a sibling skill.
+CORE is complete without any other skill. Never require a sibling skill to complete a CORE assessment.
 
-- If the user needs to structure a help, approval, or decision request because work is blocked, route that request to `oktoeight-case-method`.
-- If the user needs to validate and prepare a decision-focused meeting and pre-read, route that work to `oktoeight-fast-method`.
+Route work to another installed Oktoeight skill only when its method fits the user's need better:
 
-Do not route ordinary CORE assessment, classification, or prioritization work to another skill.
+- If the user needs to structure a help, approval, or decision request because work is blocked, use `oktoeight-case-method`.
+- If the user needs to test whether a meeting is needed or to prepare a decision meeting and its pre-read, use `oktoeight-fast-method`.
+
+If the better-fitting skill is not installed, do not pretend to run it or invent its output. Complete the CORE work that is in scope. Otherwise, explain why CORE does not apply and name the better-fitting method. Do not route ordinary CORE assessment, classification, or prioritization work to another skill.
