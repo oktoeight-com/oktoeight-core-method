@@ -20,10 +20,10 @@ CORE stands for Confidence, Outcome, Return, and Effort.
 
 | Attribute | Question | Measure |
 | --- | --- | --- |
-| Confidence | Can the project be delivered as described? | Confidence from 1 to 5 |
-| Outcome | How strongly does the project support a required result? | Outcome from 1 to 5 |
-| Return | Does the project create financial value over 36 months? | 36-month Net Value and Efficiency |
-| Effort | What work and capacity does the project require? | Work Days, Required FTE, Wait Time, Duration, and Total Cost |
+| **C**onfidence | Can the project be delivered as described? | Confidence from 1 to 5 |
+| **O**utcome | How strongly does the project support a required result? | Outcome from 1 to 5 |
+| **R**eturn | Does the project create financial value over 36 months? | 36-month Net Value and Efficiency |
+| **E**ffort | What work and capacity does the project require? | Work Days, Required FTE, Wait Time, Duration, and Total Cost |
 
 Use these anchors for Confidence and Outcome. Select the anchor that best matches the evidence. Do not average two anchors.
 
